@@ -1,0 +1,42 @@
+services:
+  mongodb:
+    image: mongo:7
+    container_name: mongodb_vps
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_INITDB_ROOT_USERNAME}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_INITDB_ROOT_PASSWORD}
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    healthcheck:
+      # ✅ Autenticación en healthcheck (usa $$ para escapar $)
+      test: mongosh --eval "db.adminCommand('ping')" -u $$MONGO_INITDB_ROOT_USERNAME -p $$MONGO_INITDB_ROOT_PASSWORD --authenticationDatabase admin
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    restart: always
+
+  backend:
+    build: ./backend
+    container_name: fastapi_app
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./backend/.env
+    depends_on:
+      mongodb:
+        condition: service_healthy
+    restart: always
+  # ✅ Contenedor SOLO para React (frontend)
+  react_frontend:
+    build: ./frontend
+    ports:
+      - "5173:5173"
+    # Probando variables de entorno del frontend
+    env_file:
+      - ./frontend/.env
+  
+
+volumes:
+  mongo_data:

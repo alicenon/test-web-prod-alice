@@ -1,0 +1,466 @@
+/* frontend/src/components/Hackademy/pages/pages.css */
+/* ESTILOS COMPARTIDOS RENOVADOS - V2 (SIN AZUL - ESTILO HACKER) */
+
+/* Variables CSS - Paleta de color más agresiva (rojos, naranjas, grises) */
+:root {
+  --color-primary: #ff4444; /* Rojo principal (acento) */
+  --color-primary-dark: #cc0000;
+  --color-primary-transparent: rgba(255, 68, 68, 0.1);
+  --color-secondary-accent: #ff8c00; /* Naranja/dorado para acentos secundarios (enlaces, bordes) */
+  --color-success-accent: #ff4444; /* ¡Ahora también rojo! (o puedes dejarlo en verde, pero te lo pongo rojo) */
+  --color-warning-accent: #ffaa00; /* Naranja para advertencias */
+  --color-bg-primary: #0a0a0a; /* Fondo principal aún más oscuro */
+  --color-bg-secondary: #141414; /* Fondo para tarjetas, bloques de código */
+  --color-bg-tertiary: #1e1e1e; /* Fondo para elementos interactivos o cabeceras */
+  --color-border: #2a2a2a; /* Color de bordes */
+  --color-text-primary: #e0e0e0; /* Texto principal (casi blanco) */
+  --color-text-secondary: #9a9a9a; /* Texto secundario (metadatos, breadcrumb) */
+  --color-text-muted: #5a5a5a; /* Texto aún más apagado */
+  --font-mono: 'Fira Code', 'JetBrains Mono', 'Cascadia Code', 'Courier New', monospace;
+  --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.7), 0 2px 4px -1px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 10px 15px -3px rgba(0, 0, 0, 0.7), 0 4px 6px -2px rgba(0, 0, 0, 0.5);
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --transition-default: all 0.2s ease-in-out;
+}
+
+/* Contenedor Principal */
+.tutorial-page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  min-height: calc(100vh - 200px);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+}
+
+/* Header del Tutorial */
+.tutorial-header {
+  margin-bottom: 3rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.breadcrumb {
+  color: var(--color-text-secondary);
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+}
+
+.breadcrumb a {
+  color: var(--color-secondary-accent); /* Ahora naranja */
+  text-decoration: none;
+  font-weight: 500;
+  transition: color var(--transition-default);
+}
+
+.breadcrumb a:hover {
+  color: var(--color-primary); /* Rojo al hacer hover */
+  text-decoration: underline;
+}
+
+.tutorial-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 0.75rem;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  background: linear-gradient(135deg, #ffffff 0%, #cccccc 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.tutorial-subtitle {
+  color: var(--color-text-secondary);
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  font-weight: 400;
+  border-left: 4px solid var(--color-primary); /* Rojo */
+  padding-left: 1rem;
+}
+
+.tutorial-meta {
+  display: flex;
+  gap: 2rem;
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+  flex-wrap: wrap;
+}
+
+.tutorial-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+/* Contenido Principal - Tipografía General */
+.tutorial-content {
+  line-height: 1.7;
+}
+
+.tutorial-content h2 {
+  color: #ffffff;
+  margin: 3rem 0 1.5rem;
+  font-size: 2rem;
+  font-weight: 600;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--color-border);
+  position: relative;
+}
+
+.tutorial-content h2::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 70px;
+  height: 2px;
+  background-color: var(--color-primary); /* Rojo */
+  border-radius: 2px;
+}
+
+.tutorial-content h3 {
+  color: #ffffff;
+  margin: 2rem 0 1rem;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.tutorial-content p {
+  margin-bottom: 1.5rem;
+  color: var(--color-text-primary);
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+/* Listas */
+.tutorial-content ul,
+.tutorial-content ol {
+  margin-bottom: 1.5rem;
+  padding-left: 1.8rem;
+}
+
+.tutorial-content li {
+  margin-bottom: 0.6rem;
+  color: var(--color-text-primary);
+  line-height: 1.7;
+}
+
+.tutorial-content li::marker {
+  color: var(--color-primary); /* Rojo */
+}
+
+/* Bloques de código */
+.code-block {
+  background: #0a0a0a;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 0;
+  margin: 2rem 0;
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.code-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1.5rem;
+  background: #111111;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+  font-family: var(--font-mono);
+}
+
+.copy-button {
+  background: var(--color-bg-tertiary);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-secondary);
+  padding: 0.3rem 1rem;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 500;
+  transition: var(--transition-default);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.copy-button:hover {
+  background: var(--color-primary); /* Rojo */
+  border-color: var(--color-primary);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.copy-button:active {
+  transform: translateY(1px);
+}
+
+.code-block pre {
+  margin: 0;
+  padding: 1.5rem;
+  overflow-x: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-primary) var(--color-bg-tertiary);
+}
+
+.code-block pre::-webkit-scrollbar {
+  height: 8px;
+}
+
+.code-block pre::-webkit-scrollbar-track {
+  background: var(--color-bg-tertiary);
+  border-radius: 4px;
+}
+
+.code-block pre::-webkit-scrollbar-thumb {
+  background: var(--color-primary); /* Rojo */
+  border-radius: 4px;
+}
+
+.code-block code {
+  color: #e2e2e2;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+/* Resaltado de sintaxis simple */
+.code-block .token.comment { color: #6a9955; }
+.code-block .token.keyword { color: #ff6b6b; } /* Rojo claro para keywords */
+.code-block .token.string { color: #ce9178; }
+.code-block .token.function { color: #dcdcaa; }
+.code-block .token.number { color: #b5cea8; }
+
+/* Imágenes */
+.image-container {
+  margin: 2rem 0;
+  text-align: center;
+}
+
+.image-container img {
+  max-width: 100%;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-md);
+  transition: transform var(--transition-default);
+}
+
+.image-container img:hover {
+  transform: scale(1.01);
+}
+
+.image-caption {
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+  margin-top: 0.75rem;
+  font-style: italic;
+}
+
+/* Notas y Advertencias - Sin azul */
+.note-box,
+.warning-box,
+.tip-box {
+  padding: 1.5rem 1.8rem;
+  margin: 2rem 0;
+  border-radius: var(--radius-lg);
+  border-left: 4px solid;
+  background: var(--color-bg-secondary);
+  box-shadow: var(--shadow-sm);
+}
+
+/* NOTE BOX: ahora con rojo también */
+.note-box {
+  border-left-color: var(--color-primary); /* Rojo */
+  background: rgba(255, 68, 68, 0.05); /* Rojo muy sutil */
+}
+
+.warning-box {
+  border-left-color: var(--color-warning-accent); /* Naranja */
+  background: rgba(255, 170, 0, 0.05);
+}
+
+.tip-box {
+  border-left-color: var(--color-success-accent); /* Rojo (o si prefieres verde, cámbialo) */
+  background: rgba(255, 68, 68, 0.03);
+}
+
+.note-box strong,
+.warning-box strong,
+.tip-box strong {
+  color: #ffffff;
+  font-size: 1.1rem;
+  display: block;
+  margin-bottom: 0.75rem;
+}
+
+.note-box ul,
+.warning-box ul,
+.tip-box ul,
+.note-box p,
+.warning-box p,
+.tip-box p {
+  margin-bottom: 0.5rem;
+  color: #d0d0d0;
+}
+
+.note-box li,
+.warning-box li,
+.tip-box li {
+  color: #d0d0d0;
+}
+
+/* Tablas */
+.tutorial-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 2rem 0;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+}
+
+.tutorial-table th,
+.tutorial-table td {
+  border: none;
+  padding: 1rem 1.2rem;
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.tutorial-table th {
+  background: #111111;
+  color: var(--color-primary); /* Rojo */
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.tutorial-table td {
+  background: var(--color-bg-secondary);
+  color: var(--color-text-primary);
+}
+
+.tutorial-table tr:last-child td {
+  border-bottom: none;
+}
+
+.tutorial-table tbody tr:hover td {
+  background: #1a1a1a;
+}
+
+/* Navegación entre tutoriales */
+.tutorial-navigation {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 4rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.nav-button {
+  padding: 0.9rem 1.8rem;
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: 40px;
+  color: var(--color-text-secondary);
+  text-decoration: none;
+  transition: var(--transition-default);
+  min-width: 200px;
+  text-align: center;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.nav-button:hover {
+  border-color: var(--color-primary); /* Rojo */
+  color: #ffffff;
+  background: #1c1c1c;
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-sm);
+}
+
+.nav-button.prev:hover {
+  padding-left: 1.5rem;
+}
+
+.nav-button.next:hover {
+  padding-right: 1.5rem;
+}
+
+/* Enlaces dentro del contenido */
+.tutorial-content a {
+  color: var(--color-secondary-accent); /* Naranja */
+  text-decoration: none;
+  font-weight: 500;
+  transition: color var(--transition-default);
+  border-bottom: 1px dotted var(--color-secondary-accent);
+}
+
+.tutorial-content a:hover {
+  color: var(--color-primary); /* Rojo */
+  border-bottom-color: var(--color-primary);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .tutorial-page {
+    padding: 1.5rem 1rem;
+  }
+
+  .tutorial-title {
+    font-size: 2rem;
+  }
+  
+  .tutorial-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .tutorial-meta {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .tutorial-navigation {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .nav-button {
+    min-width: auto;
+    width: 100%;
+  }
+  
+  .code-block pre {
+    padding: 1rem;
+    font-size: 0.8rem;
+  }
+
+  .code-header {
+    padding: 0.6rem 1rem;
+  }
+
+  .note-box, .warning-box, .tip-box {
+    padding: 1rem 1.2rem;
+  }
+
+  .tutorial-table th,
+  .tutorial-table td {
+    padding: 0.75rem 0.5rem;
+    font-size: 0.9rem;
+  }
+}

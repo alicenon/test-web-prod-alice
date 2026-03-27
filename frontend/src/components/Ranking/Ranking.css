@@ -1,0 +1,838 @@
+/* frontend/src/components/VulnMachines/Ranking.css */
+
+/* Estilo base - Prefijo específico para VulnMachines */
+.vulnmachines-page {
+  min-height: 100vh;
+  background: var(--black-dark);
+  padding: 2rem 1rem;
+}
+
+.vulnmachines-hero {
+  text-align: center;
+  margin-bottom: 3rem;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.vulnmachines-title {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.vulnmachines-red-text {
+  color: #ff4444;
+}
+
+.vulnmachines-subtitle {
+  color: #888;
+  font-size: 1.1rem;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+/* Grid principal - 3 CARDS POR FILA */
+.vulnmachines-grid {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.vulnmachines-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+/* Tarjetas de máquinas - TAMAÑO COMPACTO */
+.vuln-machine-card {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.vuln-machine-card:hover {
+  border-color: #ff4444;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(255, 68, 68, 0.2);
+}
+
+/* CONTENEDOR CUADRADO CON BORDE ROJO */
+.vuln-machine-image-container {
+  width: 100%;
+  height: 200px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #000;
+  margin-bottom: 1rem;
+  border: 4px solid #ff4444;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+/* IMAGEN DENTRO DEL CUADRADO ROJO */
+.vuln-machine-img {
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.vuln-machine-card:hover .vuln-machine-img {
+  transform: scale(1.05);
+}
+
+/* Contenido */
+.vuln-machine-name {
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Dificultad */
+.vuln-machine-difficulty {
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.3rem 0.8rem;
+  border-radius: 4px;
+  display: inline-block;
+  width: fit-content;
+  text-transform: uppercase;
+  margin-bottom: 0.8rem;
+}
+
+.vuln-difficulty-fácil {
+  background: rgba(0, 255, 136, 0.1);
+  color: #00ff88;
+  border: 1px solid rgba(0, 255, 136, 0.3);
+}
+
+.vuln-difficulty-intermedio {
+  background: rgba(255, 170, 0, 0.1);
+  color: #ffaa00;
+  border: 1px solid rgba(255, 170, 0, 0.3);
+}
+
+.vuln-difficulty-difícil {
+  background: rgba(255, 68, 68, 0.1);
+  color: #ff4444;
+  border: 1px solid rgba(255, 68, 68, 0.3);
+}
+
+.vuln-difficulty-básico {
+  background: rgba(0, 247, 255, 0.1);
+  color: #00a2ff;
+  border: 1px solid rgba(5, 197, 255, 0.3);
+}
+
+/* Descripción */
+.vuln-machine-description {
+  color: #aaa;
+  line-height: 1.4;
+  margin: 0 0 1rem 0;
+  font-size: 0.9rem;
+  flex-grow: 1;
+}
+
+/* Información adicional */
+.vuln-machine-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  padding: 0.8rem 0;
+  border-top: 1px solid #333;
+  border-bottom: 1px solid #333;
+}
+
+.vuln-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #888;
+  font-size: 0.85rem;
+}
+
+.vuln-meta-icon {
+  font-size: 1rem;
+}
+
+.vuln-meta-text {
+  font-weight: 500;
+}
+
+/* Tags */
+.vuln-machine-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.vuln-machine-tag {
+  background: rgba(255, 68, 68, 0.1);
+  color: #ff4444;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  border: 1px solid transparent;
+}
+
+/* Botón de visita */
+.vuln-visit-button {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  background: rgba(255, 68, 68, 0.1);
+  border: 2px solid #ff4444;
+  border-radius: 6px;
+  color: #ff4444;
+  font-weight: 600;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.vuln-visit-button:hover {
+  background: #ff4444;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(255, 68, 68, 0.3);
+}
+
+.vuln-button-icon {
+  font-size: 1.1rem;
+}
+
+/* Sección de instrucciones */
+.vulnmachines-instructions-section {
+  margin: 3rem 0;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.vulnmachines-instructions-title {
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.vulnmachines-instructions-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.vulnmachines-step-card {
+  background: rgba(255, 68, 68, 0.05);
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 1.5rem;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.vulnmachines-step-card:hover {
+  border-color: #ff4444;
+  transform: translateY(-3px);
+}
+
+.vulnmachines-step-number {
+  width: 40px;
+  height: 40px;
+  background: #ff4444;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  margin: 0 auto 1rem;
+}
+
+.vulnmachines-step-title {
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.vulnmachines-step-description {
+  color: #aaa;
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
+
+/* Sección informativa */
+.vulnmachines-info-section {
+  margin-top: 3rem;
+  text-align: center;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.vulnmachines-info-card {
+  background: rgba(255, 68, 68, 0.05);
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 2rem;
+}
+
+.vulnmachines-info-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #ff4444;
+}
+
+.vulnmachines-info-title {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.vulnmachines-info-text {
+  color: #aaa;
+  line-height: 1.5;
+  font-size: 1rem;
+}
+
+/* =========================================== */
+/* ESTILOS ESPECÍFICOS PARA RANKING */
+/* =========================================== */
+
+/* Mensajes de éxito/error */
+.ranking-message {
+  max-width: 1200px;
+  margin: 1rem auto;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+.ranking-message.success {
+  background: rgba(0, 255, 136, 0.1);
+  color: #00ff88;
+  border: 1px solid rgba(0, 255, 136, 0.3);
+}
+
+.ranking-message.error {
+  background: rgba(255, 68, 68, 0.1);
+  color: #ff4444;
+  border: 1px solid rgba(255, 68, 68, 0.3);
+}
+
+/* Ranking Podium */
+.ranking-podium {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: rgba(255, 68, 68, 0.05);
+  border-radius: 8px;
+  border: 1px solid #333;
+}
+
+.ranking-title {
+  color: #fff;
+  font-size: 1.1rem;
+  margin-bottom: 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.ranking-positions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.ranking-position {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0.8rem;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease;
+}
+
+.ranking-position.occupied {
+  background: rgba(0, 255, 136, 0.1);
+  border-left: 3px solid #00ff88;
+}
+
+.ranking-position.available {
+  background: rgba(255, 68, 68, 0.1);
+  border-left: 3px solid #ff4444;
+}
+
+.position-number {
+  font-weight: bold;
+  color: #ffaa00;
+  font-size: 0.9rem;
+  min-width: 40px;
+}
+
+.position-user {
+  color: #fff;
+  font-size: 0.9rem;
+  font-weight: 500;
+  flex-grow: 1;
+  text-align: center;
+}
+
+.position-date {
+  color: #888;
+  font-size: 0.7rem;
+  min-width: 70px;
+  text-align: right;
+}
+
+/* Botón para ocupar puesto */
+.submit-flag-btn {
+  width: 100%;
+  padding: 0.7rem;
+  background: #ff4444;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+.submit-flag-btn:hover {
+  background: #ff2222;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 68, 68, 0.3);
+}
+
+.ranking-full {
+  text-align: center;
+  padding: 0.7rem;
+  background: rgba(255, 68, 68, 0.1);
+  color: #ff4444;
+  border-radius: 6px;
+  font-weight: bold;
+  border: 1px dashed #ff4444;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+}
+
+/* =========================================== */
+/* ESTILOS PARA MODAL (NUEVO SISTEMA) */
+/* =========================================== */
+
+.ranking-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+  animation: fadeInOverlay 0.3s ease;
+}
+
+@keyframes fadeInOverlay {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.ranking-modal {
+  background: #1a1a1a;
+  border: 2px solid #ff4444;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
+  animation: slideInModal 0.3s ease;
+}
+
+@keyframes slideInModal {
+  from { 
+    opacity: 0;
+    transform: translateY(-20px) scale(0.95);
+  }
+  to { 
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.modal-header {
+  padding: 1.5rem 1.5rem 0.5rem;
+  border-bottom: 1px solid #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.modal-header h3 {
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin: 0;
+  flex-grow: 1;
+}
+
+.modal-close-btn {
+  background: none;
+  border: none;
+  color: #888;
+  font-size: 2rem;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  border-radius: 50%;
+}
+
+.modal-close-btn:hover {
+  background: rgba(255, 68, 68, 0.1);
+  color: #ff4444;
+  transform: rotate(90deg);
+}
+
+.modal-content {
+  padding: 1.5rem;
+}
+
+.modal-message {
+  padding: 0.8rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  font-weight: bold;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.modal-message.success {
+  background: rgba(0, 255, 136, 0.1);
+  color: #00ff88;
+  border: 1px solid rgba(0, 255, 136, 0.3);
+}
+
+.modal-message.error {
+  background: rgba(255, 68, 68, 0.1);
+  color: #ff4444;
+  border: 1px solid rgba(255, 68, 68, 0.3);
+}
+
+/* Formulario dentro del modal */
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  display: block;
+  color: #aaa;
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+  font-weight: 500;
+}
+
+.form-input {
+  width: 100%;
+  padding: 0.7rem;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid #333;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #ff4444;
+  background: rgba(255, 68, 68, 0.1);
+  box-shadow: 0 0 0 2px rgba(255, 68, 68, 0.2);
+}
+
+.form-input::placeholder {
+  color: #666;
+}
+
+.form-input:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.modal-instructions {
+  background: rgba(255, 68, 68, 0.05);
+  border: 1px solid rgba(255, 68, 68, 0.2);
+  border-radius: 6px;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+.modal-instructions p {
+  color: #fff;
+  font-weight: 600;
+  margin: 0 0 0.5rem 0;
+}
+
+.modal-instructions ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+.modal-instructions li {
+  margin-bottom: 0.3rem;
+}
+
+.modal-instructions code {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffaa00;
+  padding: 0.2rem 0.4rem;
+  border-radius: 3px;
+  font-family: monospace;
+}
+
+.modal-actions {
+  padding: 1rem 1.5rem 1.5rem;
+  display: flex;
+  gap: 0.8rem;
+  border-top: 1px solid #333;
+}
+
+.submit-btn {
+  flex: 1;
+  padding: 0.8rem;
+  background: #00ff88;
+  color: #000;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.submit-btn:hover {
+  background: #00cc6a;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 255, 136, 0.3);
+}
+
+.cancel-btn {
+  flex: 1;
+  padding: 0.8rem;
+  background: rgba(255, 255, 255, 0.1);
+  color: #aaa;
+  border: 1px solid #333;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.cancel-btn:hover {
+  background: rgba(255, 68, 68, 0.1);
+  color: #ff4444;
+  border-color: #ff4444;
+  transform: translateY(-2px);
+}
+
+.success-btn {
+  flex: 1;
+  padding: 0.8rem;
+  background: #00ff88;
+  color: #000;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.success-btn:hover {
+  background: #00cc6a;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 255, 136, 0.3);
+}
+
+/* Asegurar que el ranking se vea bien en cards más altas */
+.vuln-machine-content {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.ranking-podium {
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.ranking-positions {
+  flex-grow: 1;
+}
+
+/* Animaciones adicionales */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.ranking-position.occupied:hover {
+  animation: pulse 0.5s ease;
+  background: rgba(0, 255, 136, 0.15);
+}
+
+.ranking-position.available:hover {
+  background: rgba(255, 68, 68, 0.15);
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .vulnmachines-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .vulnmachines-instructions-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .vulnmachines-title {
+    font-size: 2.5rem;
+  }
+  
+  .vulnmachines-container {
+    grid-template-columns: 1fr;
+  }
+  
+  .vulnmachines-instructions-steps {
+    grid-template-columns: 1fr;
+  }
+  
+  .vuln-machine-meta {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  
+  .vuln-machine-image-container {
+    height: 180px;
+  }
+  
+  .modal-actions {
+    flex-direction: column;
+  }
+  
+  .ranking-modal {
+    max-width: 95%;
+    margin: 1rem;
+  }
+  
+  .modal-header h3 {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .vulnmachines-page {
+    padding: 1.5rem 1rem;
+  }
+  
+  .vuln-machine-card {
+    padding: 1.2rem;
+  }
+  
+  .vulnmachines-title {
+    font-size: 2rem;
+  }
+  
+  .vulnmachines-instructions-title {
+    font-size: 1.5rem;
+  }
+  
+  .ranking-title {
+    font-size: 1rem;
+  }
+  
+  .position-number,
+  .position-user {
+    font-size: 0.8rem;
+  }
+  
+  .position-date {
+    font-size: 0.65rem;
+  }
+  
+  .submit-flag-btn {
+    font-size: 0.85rem;
+    padding: 0.6rem;
+  }
+  
+  .ranking-modal {
+    max-width: 100%;
+    margin: 0.5rem;
+  }
+  
+  .modal-header {
+    padding: 1rem 1rem 0.5rem;
+  }
+  
+  .modal-content {
+    padding: 1rem;
+  }
+  
+  .modal-actions {
+    padding: 1rem;
+  }
+}

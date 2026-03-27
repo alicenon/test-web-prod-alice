@@ -1,0 +1,155 @@
+	[
+		{
+			"machine_id": 1,
+			"name": "ARCODE",
+			"difficulty": "Difícil",
+			"description": "Máquina básica con vulnerabilidades SMB y FTP",
+			"image": "/arcode.png",
+			"size": "130 MB",
+			"tags": ["SMB", "FTP", "Enumeración"],
+			"author": "y3rm4n",
+			"rankings": [
+			{ "position": 1, "username": null, "solvedAt": null },
+			{ "position": 2, "username": null, "solvedAt": null },
+			{ "position": 3, "username": null, "solvedAt": null }
+			],
+			"link": "https://mega.nz/file/vAxGTCLK#IY8S5h3vwq5tdQA8BT2HOCiRmKdKM7WPEly9QmJI9DQ",
+			"correct_flag": "HTB{4rC0d3_Fl4g_2024}"
+		},
+				{
+			"machine_id": 2,
+			"name": "ANONYMOUS",
+			"difficulty": "Fácil",
+			"description": "Máquina clásica para aprender explotación web",
+			"image": "/anonymous.png",
+			"size": "195 MB",
+			"tags": ["Web", "SQLi", "LFI"],
+			"author": "y3rm4n",
+			"rankings": [
+			{ "position": 1, "username": null, "solvedAt": null },
+			{ "position": 2, "username": null, "solvedAt": null },
+			{ "position": 3, "username": null, "solvedAt": null }
+			],
+			"link": "https://mega.nz/file/vURwjZ4K#5VEtGBCP7z_zk9rxFNuYflwjr0fbmkxfVnm90IyRuKQ",
+			"correct_flag": "HTB{4n0nym0u5_Fl4g_2024}"
+		},
+				{
+			"machine_id": 3,
+			"name": "BUGCHAIN",
+			"difficulty": "Fácil",
+			"description": "Entorno con múltiples servicios vulnerables",
+			"image": "/bugchain.png",
+			"size": "130 MB",
+			"tags": ["Metasploit", "Multiple", "Services"],
+			"author": "y3rm4n",
+			"rankings": [
+			{ "position": 1, "username": null, "solvedAt": null },
+			{ "position": 2, "username": null, "solvedAt": null },
+			{ "position": 3, "username": null, "solvedAt": null }
+			],
+			"link": "https://mega.nz/file/2QYCwKSI#EbcLumT8PlIGS2_auHTFcnypmylQf1QZelCyDW_Ussg",
+			"correct_flag": "HTB{Bu6Ch41n_Fl4g_2024}"
+		},
+				{
+			"machine_id": 4,
+			"name": "MONKEY",
+			"difficulty": "Intermedio",
+			"description": "Máquina para practicar buffer overflow",
+			"image": "/monkey.png",
+			"size": "102 MB",
+			"tags": ["Buffer Overflow", "Reversing"],
+			"author": "y3rm4n",
+			"rankings": [
+			{ "position": 1, "username": null, "solvedAt": null },
+			{ "position": 2, "username": null, "solvedAt": null },
+			{ "position": 3, "username": null, "solvedAt": null }
+			],
+			"link": "https://mega.nz/file/aYoRXQwa#i3Nxy8kFQmGsOXs5LEvlEO3GrDPffsSdnlUAevekajM",
+			"correct_flag": "HTB{M0nk3y_Fl4g_2024}"
+		},
+				{
+			"machine_id": 5,
+			"name": "MIRASOYROOT",
+			"difficulty": "Fácil",
+			"description": "Sistema operativo vulnerable completo",
+			"image": "/mirasoyroot.png",
+			"size": "127 MB",
+			"tags": ["OS", "Web", "PrivEsc"],
+			"author": "y3rm4n",
+			"rankings": [
+			{ "position": 1, "username": null, "solvedAt": null },
+			{ "position": 2, "username": null, "solvedAt": null },
+			{ "position": 3, "username": null, "solvedAt": null }
+			],
+			"link": "https://mega.nz/file/yB4ynQRA#E-k2pwG-7bGU-7Knx6bBY35yRg6B694iJdTfrCJKieM",
+			"correct_flag": "HTB{M1r450yr00t_Fl4g_2024}"
+		},
+				{
+			"machine_id": 6,
+			"name": "SABORES OCULTOS",
+			"difficulty": "Intermedio",
+			"description": "Máquina estilo HackTheBox con múltiples vectores",
+			"image": "/saboresocultos.png",
+			"size": "220 MB",
+			"tags": ["Realistic", "Multiple", "Challenges"],
+			"author": "y3rm4n",
+			"rankings": [
+			{ "position": 1, "username": null, "solvedAt": null },
+			{ "position": 2, "username": null, "solvedAt": null },
+			{ "position": 3, "username": null, "solvedAt": null }
+			],
+			"link": "https://mega.nz/file/SMRB2BqI#KMMSXpBfwq64rVh59600O5oBnlAf8jEwcrTuOGnQN1I",
+			"correct_flag": "HTB{S4b0r35_0Cult0s_Fl4g}"
+		},
+				{
+			"machine_id": 7,
+			"name": "ROOTOR",
+			"difficulty": "Difícil",
+			"description": "Aplicación web deliberadamente vulnerable para practicar",
+			"image": "/rootor.png",
+			"size": "103 MB",
+			"tags": ["Web", "OWASP", "Training"],
+			"author": "y3rm4n",
+			"rankings": [
+			{ "position": 1, "username": null, "solvedAt": null },
+			{ "position": 2, "username": null, "solvedAt": null },
+			{ "position": 3, "username": null, "solvedAt": null }
+			],
+			"link": "https://mega.nz/file/HZwCESZS#-M1L8-H3l2yNYnDFSFDIOBrVnBflnxi5dmwKYctFvRQ",
+			"correct_flag": "HTB{R00t0r_Fl4g_2024}"
+		},
+				{
+			"machine_id": 8,
+			"name": "TIME TRAVERSAL",
+			"difficulty": "Básico",
+			"description": "Damn Vulnerable Web Application para principiantes",
+			"image": "/timetraversal.png",
+			"size": "133 MB",
+			"tags": ["Web", "Beginner", "PHP"],
+			"author": "y3rm4n",
+			"rankings": [
+			{ "position": 1, "username": null, "solvedAt": null },
+			{ "position": 2, "username": null, "solvedAt": null },
+			{ "position": 3, "username": null, "solvedAt": null }
+			],
+			"link": "https://mega.nz/file/uVZ1nRpY#v9cqXj4LD3ViplXbyO9fwexqdynfWImV51NpebBcJac",
+			"correct_flag": "HTB{T1m3_Tr4v3rs4l_Fl4g}"
+		},
+				{
+			"machine_id": 9,
+			"name": "FUZZER",
+			"difficulty": "Básico",
+			"description": "Aplicación moderna con vulnerabilidades OWASP Top 10",
+			"image": "/fuzzer.png",
+			"size": "131 MB",
+			"tags": ["Modern", "OWASP", "JavaScript"],
+			"author": "y3rm4n",
+			"rankings": [
+			{ "position": 1, "username": null, "solvedAt": null },
+			{ "position": 2, "username": null, "solvedAt": null },
+			{ "position": 3, "username": null, "solvedAt": null }
+			],
+			"link": "https://mega.nz/file/iVJ3kZwb#rNNjsxIolVS6jSbjZpTFUvPG63gkQxwFCxLtPk3__-A",
+			"correct_flag": "HTB{Fuzz3r_Fl4g_2024}"
+		}
+	]

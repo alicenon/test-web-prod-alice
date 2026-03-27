@@ -1,0 +1,142 @@
+/* Filtro Minimalista - Estilo Cyberpunk */
+.vulnmachines-filter-section {
+  max-width: 1400px;
+  margin: 2rem auto 3rem;
+  padding: 0 1rem;
+}
+
+.vulnmachines-filter-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(26, 26, 26, 0.7);
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 1.2rem 1.5rem;
+  backdrop-filter: blur(10px);
+}
+
+.vulnmachines-filter-buttons {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.vulnmachines-filter-button {
+  background: transparent;
+  border: 1px solid #444;
+  color: #aaa;
+  padding: 0.5rem 1.2rem;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  position: relative;
+  overflow: hidden;
+}
+
+.vulnmachines-filter-button:hover {
+  border-color: #ff4444;
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+.vulnmachines-filter-button-active {
+  color: #fff;
+  border-color: #ff4444;
+  background: rgba(255, 68, 68, 0.1);
+  box-shadow: 0 0 10px rgba(255, 68, 68, 0.3);
+}
+
+/* Colores específicos para cada dificultad en el filtro */
+.vulnmachines-filter-button-active.vulnmachines-filter-todas {
+  border-color: #fff;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.vulnmachines-filter-button-active.vulnmachines-filter-fácil {
+  border-color: #00ff88;
+  color: #00ff88;
+  background: rgba(0, 255, 136, 0.1);
+}
+
+.vulnmachines-filter-button-active.vulnmachines-filter-básico {
+  border-color: #00a2ff;
+  color: #00a2ff;
+  background: rgba(0, 162, 255, 0.1);
+}
+
+.vulnmachines-filter-button-active.vulnmachines-filter-intermedio {
+  border-color: #ffaa00;
+  color: #ffaa00;
+  background: rgba(255, 170, 0, 0.1);
+}
+
+.vulnmachines-filter-button-active.vulnmachines-filter-difícil {
+  border-color: #ff4444;
+  color: #ff4444;
+  background: rgba(255, 68, 68, 0.1);
+}
+
+/* Contador de máquinas */
+.vulnmachines-filter-count {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  background: rgba(255, 68, 68, 0.1);
+  border: 1px solid rgba(255, 68, 68, 0.3);
+  border-radius: 4px;
+}
+
+.vulnmachines-filter-count-number {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #ff4444;
+}
+
+.vulnmachines-filter-count-text {
+  font-size: 0.9rem;
+  color: #aaa;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Responsive para el filtro */
+@media (max-width: 768px) {
+  .vulnmachines-filter-container {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+  }
+  
+  .vulnmachines-filter-buttons {
+    justify-content: center;
+    width: 100%;
+  }
+  
+  .vulnmachines-filter-button {
+    padding: 0.4rem 1rem;
+    font-size: 0.85rem;
+  }
+  
+  .vulnmachines-filter-count {
+    align-self: stretch;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .vulnmachines-filter-buttons {
+    gap: 0.3rem;
+  }
+  
+  .vulnmachines-filter-button {
+    padding: 0.3rem 0.8rem;
+    font-size: 0.8rem;
+  }
+}

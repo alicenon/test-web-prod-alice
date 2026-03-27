@@ -1,0 +1,160 @@
+/* frontend/src/components/VulnLabs/VulnLabs.css */
+.vulnlabs-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--black-dark) 0%, var(--black) 100%);
+}
+
+/* Hero Section */
+.vulnlabs-hero {
+  padding: 4rem 1rem;
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+@media (min-width: 768px) {
+  .vulnlabs-hero {
+    padding: 6rem 2rem;
+  }
+}
+
+.vulnlabs-hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.vulnlabs-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  color: var(--white);
+}
+
+@media (min-width: 768px) {
+  .vulnlabs-title {
+    font-size: 4.5rem;
+  }
+}
+
+.red-text {
+  color: var(--hacker-red);
+}
+
+.vulnlabs-subtitle {
+  font-size: 1.2rem;
+  color: var(--gray);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Cards Section */
+.vulnlabs-cards {
+  padding: 4rem 1rem;
+}
+
+@media (min-width: 768px) {
+  .vulnlabs-cards {
+    padding: 6rem 2rem;
+  }
+}
+
+.cards-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 768px) {
+  .cards-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .cards-container {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Card Styles */
+.vulnlabs-card {
+  background-color: var(--black-light);
+  border: 1px solid var(--gray-dark);
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.vulnlabs-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background-color: var(--card-color);
+  transition: height 0.3s ease;
+}
+
+.vulnlabs-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--hacker-red);
+}
+
+.vulnlabs-card:hover::before {
+  height: 8px;
+}
+
+.card-icon {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.card-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: var(--white);
+}
+
+.card-description {
+  color: var(--gray);
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+
+/* Info Section */
+.vulnlabs-info {
+  padding: 4rem 1rem;
+  background-color: var(--black-dark);
+}
+
+@media (min-width: 768px) {
+  .vulnlabs-info {
+    padding: 6rem 2rem;
+  }
+}
+
+.info-container {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.info-container h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: var(--white);
+}
+
+.info-container p {
+  color: var(--gray);
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
